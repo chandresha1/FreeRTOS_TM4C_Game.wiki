@@ -48,6 +48,10 @@ Push_button.c - This file has a function to configure GPIO pin as input and gene
 
 Other information related to the program is mentioned as a comment in an individual file. 
 
+few glimpse of how this game looks on LCD. 
+[https://cloud.githubusercontent.com/assets/17572062/13862722/00b6e39e-ecbb-11e5-8138-87f6a243d4ee.jpg]
+[https://cloud.githubusercontent.com/assets/17572062/13862723/00ba7978-ecbb-11e5-87cb-3bb3bc78743f.jpg]
+[https://cloud.githubusercontent.com/assets/17572062/13862721/00b486d0-ecbb-11e5-9f3a-257616895fe6.jpg] 
 
 
 
